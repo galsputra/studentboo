@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/itemHome"
+        android:icon="@drawable/ic_home"
+        android:title="@string/menu_beranda" />
+    <item
+        android:id="@+id/itemCourse"
+        android:icon="@drawable/ic_course"
+        android:title="@string/menu_matkul" />
+    <item
+        android:id="@+id/itemDeadline"
+        android:icon="@drawable/ic_deadline"
+        android:title="@string/menu_deadline" />
+    <item
+        android:id="@+id/itemSchedule"
+        android:icon="@drawable/ic_schedule"
+        android:title="@string/menu_jadwal" />
+</menu>

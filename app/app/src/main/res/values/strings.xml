@@ -1,3 +1,143 @@
 <resources>
-    <string name="app_name">StudentBoo</string>
+    <string name="app_name">Student-Boo</string>
+
+    <string name="login_judul">Student-Boo</string>
+    <string name="login_subjudul">Masuk untuk melanjutkan</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_ke_register">Belum punya akun? Daftar</string>
+
+    <string name="register_judul">Buat Akun</string>
+    <string name="register_subjudul">Isi data di bawah untuk mendaftar</string>
+    <string name="hint_nama">Nama lengkap</string>
+    <string name="hint_konfirmasi">Konfirmasi password</string>
+    <string name="btn_daftar">Daftar</string>
+    <string name="btn_ke_login">Sudah punya akun? Masuk</string>
+
+    <string name="menu_beranda">Beranda</string>
+    <string name="menu_matkul">Matkul</string>
+    <string name="menu_deadline">Deadline</string>
+    <string name="menu_jadwal">Jadwal</string>
+
+    <string name="menu_logout">Logout</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="matkul_kosong">Belum ada mata kuliah. Tekan + untuk menambah.</string>
+    <string name="desc_tambah_matkul">Tambah mata kuliah</string>
+    <string name="desc_edit_matkul">Ubah mata kuliah</string>
+    <string name="desc_hapus_matkul">Hapus mata kuliah</string>
+
+    <string name="form_judul_tambah">Tambah Matkul</string>
+    <string name="form_judul_ubah">Ubah Matkul</string>
+    <string name="hint_nama_matkul">Nama mata kuliah</string>
+    <string name="hint_pertemuan">Jumlah pertemuan (1-30)</string>
+    <string name="label_sks">SKS</string>
+    <string name="label_target">Target nisbi</string>
+    <string name="hint_batas_lemah">Batas Lemah</string>
+    <string name="hint_batas_aman">Batas Aman</string>
+    <string name="keterangan_batas">Nilai di bawah Batas Lemah berstatus Lemah, nilai mulai Batas Aman berstatus Aman, di antaranya Kurang.</string>
+    <string name="label_template">Template struktur nilai</string>
+    <string name="rdo_kosong">Kosong (atur struktur sendiri)</string>
+    <string name="rdo_nts_nas">NTS 50% + NAS 50%</string>
+    <string name="btn_simpan">Simpan</string>
+
+    <string name="tab_target">Target</string>
+    <string name="tab_nilai">Nilai</string>
+    <string name="tab_status">Status</string>
+    <string name="tab_komponen">Komponen</string>
+
+    <string name="komponen_kosong">Belum ada komponen. Tekan + untuk mulai.</string>
+    <string name="desc_tambah_struktur">Tambah kelompok atau komponen</string>
+    <string name="desc_edit_komponen">Ubah komponen</string>
+    <string name="desc_hapus_komponen">Hapus komponen</string>
+
+    <string name="struktur_form_tambah">Tambah Struktur Nilai</string>
+    <string name="struktur_form_ubah">Ubah Komponen</string>
+    <string name="label_mode">Yang ditambahkan</string>
+    <string name="rdo_kelompok">Kelompok nilai (mis. NTS, NAS)</string>
+    <string name="rdo_komponen">Komponen (mis. Quiz, Tugas)</string>
+    <string name="hint_nama_kelompok">Nama kelompok (mis. NTS)</string>
+    <string name="hint_bobot_kelompok">Bobot kelompok terhadap nilai akhir (1-100)</string>
+    <string name="bantu_bobot_kelompok">Total bobot semua kelompok harus 100%.</string>
+    <string name="label_pilih_kelompok">Kelompok</string>
+    <string name="hint_nama_komponen">Nama komponen (mis. Quiz)</string>
+    <string name="label_tipe">Tipe</string>
+    <string name="hint_bobot_komponen">Bobot dalam kelompok (1-100)</string>
+    <string name="hint_jumlah_item">Jumlah item (1-20)</string>
+    <string name="bantu_bobot_item">Bobot komponen dibagi rata ke semua item di dalamnya</string>
+
+    <string name="nilai_kosong">Belum ada item nilai. Atur komponen di tab Komponen.</string>
+    <string name="desc_ikon_deadline">Deadline</string>
+
+    <string name="item_detail_judul">Detail Item</string>
+    <string name="hint_judul_item">Judul item</string>
+    <string name="hint_nilai_item">Nilai (0-100, kosongkan bila belum keluar)</string>
+    <string name="hint_tanggal_deadline">Tanggal deadline (opsional)</string>
+    <string name="btn_hapus_tanggal">Hapus tanggal</string>
+    <string name="label_jam">Jam</string>
+    <string name="label_menit">Menit</string>
+    <string name="label_materi">Materi</string>
+    <string name="rdo_pertemuan">Pilih pertemuan</string>
+    <string name="rdo_nama_materi">Tulis nama materi</string>
+    <string name="hint_nama_materi">Nama materi</string>
+    <string name="hint_link_item">Link (opsional)</string>
+    <string name="btn_buka_link">Buka Link</string>
+    <string name="chk_selesai">Sudah dikerjakan / dikumpulkan</string>
+
+    <string name="target_judul_ringkasan">Ringkasan nilai</string>
+    <string name="target_judul_hasil">Hasil perhitungan</string>
+    <string name="target_judul_sisa">Item yang belum bernilai</string>
+    <string name="target_asumsi">Hasil mengasumsikan semua item tersisa mendapat nilai yang sama; bobot komponen dibagi rata ke item.</string>
+    <string name="label_nilai_minimum">Nilai minimum</string>
+
+    <string name="label_aman">Aman</string>
+    <string name="label_kurang">Kurang</string>
+    <string name="label_lemah">Lemah</string>
+    <string name="status_judul_filter">Tampilkan</string>
+    <string name="status_semua">Semua</string>
+    <string name="status_review">Review (Lemah + Kurang)</string>
+    <string name="status_kosong">Belum ada nilai yang masuk.</string>
+
+    <string name="deadline_kosong">Tidak ada deadline</string>
+    <string name="filter_semua_matkul">Semua matkul</string>
+    <string name="label_filter_matkul">Mata kuliah</string>
+    <string name="label_filter_tipe">Jenis</string>
+    <string name="tipe_semua">Semua</string>
+    <string name="tipe_tugas">Tugas</string>
+    <string name="tipe_quiz">Quiz</string>
+    <string name="tipe_ujian">Ujian</string>
+    <string name="chk_sembunyikan">Sembunyikan yang sudah selesai</string>
+    <string name="label_terlambat">TERLAMBAT</string>
+
+    <string name="jadwal_kosong">Tidak ada kelas hari ini.</string>
+    <string name="label_hari_ini">Hari ini</string>
+    <string name="label_ruang">Ruang</string>
+    <string name="desc_tambah_jadwal">Tambah jadwal</string>
+    <string name="desc_hapus_jadwal">Hapus jadwal</string>
+
+    <string name="tab_sen">Sen</string>
+    <string name="tab_sel">Sel</string>
+    <string name="tab_rab">Rab</string>
+    <string name="tab_kam">Kam</string>
+    <string name="tab_jum">Jum</string>
+    <string name="tab_sab">Sab</string>
+    <string name="tab_min">Min</string>
+
+    <string name="jadwal_form_judul">Tambah Jadwal</string>
+    <string name="label_hari">Hari</string>
+    <string name="label_jam_mulai">Jam mulai</string>
+    <string name="label_jam_selesai">Jam selesai</string>
+    <string name="hint_ruang">Ruang (opsional)</string>
+    <string name="hint_link_kelas">Link kelas daring (opsional)</string>
+
+    <string name="home_judul_deadline">Deadline terdekat</string>
+    <string name="home_judul_kelas">Kelas hari ini</string>
+    <string name="home_deadline_kosong">Tidak ada deadline terdekat</string>
+    <string name="home_kelas_kosong">Tidak ada kelas hari ini.</string>
+    <string name="home_ajakan">Belum ada mata kuliah. Tambahkan mata kuliah pertamamu untuk mulai memakai Student-Boo.</string>
+    <string name="btn_tambah_matkul">Tambah Matkul</string>
+    <string name="btn_bagikan_agenda">Bagikan Agenda</string>
+
 </resources>
